@@ -1,0 +1,22 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Forms 05 - Feedback</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<form id="form">
+<h1>Feedback</h1>
+<input id="name" required placeholder="Name">
+<textarea id="message" required placeholder="Your feedback">
+</textarea>
+<button>Send feedback</button>
+</form>
+<p id="output" class="output">
+</p>
+<script>form.onsubmit=e=>{e.preventDefault();output.textContent=form.checkValidity()?'Thank you for your feedback.':'Please complete the form.'};</script>
+</main>
+</body>
+</html>

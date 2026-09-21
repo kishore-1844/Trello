@@ -1,0 +1,5 @@
+body { margin: 0; background: #f8fafc; color: #1e293b; font-family: Georgia, serif; }
+.page { max-width: 700px; margin: 4rem auto; padding: 2rem; background: white; border: 1px solid #cbd5e1; }
+h1 { color: #1e3a8a; }
+.external-button { padding: 0.7rem 1rem; border: 0; border-radius: 4px; background: #1e3a8a; color: white; cursor: pointer; }
+a { color: #0369a1; }

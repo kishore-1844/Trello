@@ -1,0 +1,16 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form 26 - Strength Meter</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<input id="password" type="password">
+<progress id="meter" max="4" value="0">
+</progress>
+<script>password.oninput=()=>meter.value=[password.value.length>=8,/[A-Z]/.test(password.value),/\d/.test(password.value),/\W/.test(password.value)].filter(Boolean).length;</script>
+</main>
+</body>
+</html>

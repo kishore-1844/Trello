@@ -1,0 +1,18 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Browser 05 - localStorage</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<h1>localStorage</h1>
+<input id="value" placeholder="Value">
+<button onclick="localStorage.setItem('demo',value.value);output.textContent='Saved'">Save</button>
+<button onclick="output.textContent=localStorage.getItem('demo')||'Nothing saved'">Read</button>
+<p id="output" class="output">
+</p>
+</main>
+</body>
+</html>

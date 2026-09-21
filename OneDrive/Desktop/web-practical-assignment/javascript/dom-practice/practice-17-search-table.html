@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM Practice 17 - Search Table</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<input id="search" placeholder="Search">
+<table>
+<tbody id="rows">
+<tr>
+<td>Analytics</td>
+</tr>
+<tr>
+<td>Reports</td>
+</tr>
+<tr>
+<td>Settings</td>
+</tr>
+</tbody>
+</table>
+<script>search.oninput=()=>rows.querySelectorAll('tr').forEach(row=>row.hidden=!row.textContent.toLowerCase().includes(search.value.toLowerCase()));</script>
+</main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Project 01 - Calculator</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<h1>Digital calculator</h1>
+<input id="expression" value="12 + 8">
+<button onclick="output.textContent=Function('return '+expression.value)()">Calculate</button>
+<p id="output" class="output">
+</p>
+</main>
+</body>
+</html>

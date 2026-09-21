@@ -1,0 +1,16 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM Practice 30 - Character Counter</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<textarea id="text" maxlength="120">
+</textarea>
+<p id="counter">0 / 120</p>
+<script>text.oninput=()=>counter.textContent=`${text.value.length} / 120`;</script>
+</main>
+</body>
+</html>

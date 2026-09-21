@@ -1,0 +1,23 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS 88 - Form Validation</title>
+<link rel="stylesheet" href="css-advanced.css">
+</head>
+<body>
+<main class="page">
+<form class="form-card">
+<h1>Validation messages</h1>
+<label>Email<input class="invalid" type="email" value="not-an-email" aria-invalid="true">
+</label>
+<span class="error">Enter a valid email address.</span>
+<label>Password<input class="invalid" type="password" aria-invalid="true">
+</label>
+<span class="error">Password must contain at least 8 characters.</span>
+<button class="button">Continue</button>
+</form>
+</main>
+</body>
+</html>

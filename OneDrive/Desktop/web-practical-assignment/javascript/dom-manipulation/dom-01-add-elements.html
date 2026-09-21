@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM 01 - Add Elements</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<h1>Add elements dynamically</h1>
+<button id="add">Add card</button>
+<section id="list">
+</section>
+<script>add.onclick = () => list.insertAdjacentHTML('beforeend', '<p class="item">New element added.</p>');</script>
+</main>
+</body>
+</html>

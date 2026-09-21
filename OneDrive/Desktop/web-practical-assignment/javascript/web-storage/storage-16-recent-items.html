@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Storage 16 - Recently Viewed</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<button onclick="view('Dashboard')">View dashboard</button>
+<button onclick="view('Reports')">View reports</button>
+<p id="output" class="output">
+</p>
+<script>function view(item){let recent=JSON.parse(localStorage.getItem('recent')||'[]').filter(x=>x!==item);recent.unshift(item);localStorage.setItem('recent',JSON.stringify(recent));output.textContent=recent.join(', ')}</script>
+</main>
+</body>
+</html>

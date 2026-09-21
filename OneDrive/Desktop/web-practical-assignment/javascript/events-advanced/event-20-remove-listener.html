@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Event 20 - Remove Listener</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<button id="button">Click</button>
+<button onclick="button.removeEventListener('click',handler)">Remove listener</button>
+<p id="output">
+</p>
+<script>function handler(){output.textContent='Listener active'}button.addEventListener('click',handler);</script>
+</main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Browser 18 - Geolocation</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<button onclick="navigator.geolocation.getCurrentPosition(position=>output.textContent=`Lat: ${position.coords.latitude}`)">Request location</button>
+<p id="output" class="output">
+</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,29 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS 21 - Positioning</title>
+  <style>
+    body { font: 1rem Arial; margin: 0; padding: 4rem 2rem; }
+    .stage { height: 420px; position: relative; border: 2px solid #94a3b8; }
+    .item { padding: 1rem; background: #bfdbfe; margin: 0.5rem; }
+    .relative { position: relative; left: 20px; }
+    .absolute { position: absolute; right: 1rem; top: 5rem; background: #fbbf24; }
+    .fixed { position: fixed; right: 1rem; bottom: 1rem; background: #dc2626; color: white; padding: 1rem; }
+    .sticky { position: sticky; top: 0; background: #0f766e; color: white; padding: 0.8rem; }
+  </style>
+</head>
+<body>
+<div class="sticky">Sticky header</div>
+<main class="stage">
+<div class="item">Static item</div>
+<div class="item relative">Relative item</div>
+<div class="item absolute">Absolute item</div>
+</main>
+<div class="fixed">Fixed help</div>
+<p>
+<a href="index.html">Back to CSS exercises</a>
+</p>
+</body>
+</html>

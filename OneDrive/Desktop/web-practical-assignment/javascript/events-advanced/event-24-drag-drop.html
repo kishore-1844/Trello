@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Event 24 - Drag Drop</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<div id="drag" class="box" draggable="true">Drag me</div>
+<div id="drop" class="item">Drop here</div>
+<p id="output">
+</p>
+<script>drag.ondragstart=e=>e.dataTransfer.setData('text','x');drop.ondragover=e=>e.preventDefault();drop.ondrop=()=>output.textContent='Dropped';</script>
+</main>
+</body>
+</html>

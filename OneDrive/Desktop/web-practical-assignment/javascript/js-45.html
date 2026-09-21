@@ -1,0 +1,22 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 45 - Local Storage</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>localStorage</h1>
+<input id="name" placeholder="Your name">
+<button id="save">Save</button>
+<p class="output" id="output">
+</p>
+<script>output.textContent = localStorage.getItem('studentName') || 'Nothing saved yet.'; save.onclick = () => { localStorage.setItem('studentName', name.value); output.textContent = `Saved: ${name.value}`; };</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>

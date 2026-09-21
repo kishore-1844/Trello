@@ -1,0 +1,22 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Forms 01 - Student Registration</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<form id="form">
+<h1>Student registration</h1>
+<input id="name" required placeholder="Full name">
+<input id="email" required type="email" placeholder="Email">
+<input id="course" required placeholder="Course">
+<button>Register</button>
+</form>
+<p id="output" class="output">
+</p>
+<script>form.onsubmit=e=>{e.preventDefault();output.textContent=form.checkValidity()?'Registration successful.':'Complete all fields.'};</script>
+</main>
+</body>
+</html>

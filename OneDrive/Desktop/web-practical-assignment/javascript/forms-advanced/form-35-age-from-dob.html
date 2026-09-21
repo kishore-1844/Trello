@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form 35 - Age from DOB</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<input id="dob" type="date">
+<button onclick="calculate()">Calculate age</button>
+<p id="output" class="output">
+</p>
+<script>function calculate(){const birth=new Date(dob.value);const today=new Date();output.textContent=`Age: ${today.getFullYear()-birth.getFullYear()}`}</script>
+</main>
+</body>
+</html>

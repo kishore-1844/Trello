@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 39 - Spread Rest</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>Spread and rest operators</h1>
+<p class="output" id="output">
+</p>
+<script>const first = [1, 2]; const combined = [...first, 3, 4]; function total(...numbers) { return numbers.reduce((sum, number) => sum + number, 0); } output.textContent = `Spread: ${combined.join(', ')}\nRest total: ${total(...combined)}`;</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>

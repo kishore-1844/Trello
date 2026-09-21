@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form 16 - Required Fields</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<form id="form">
+<input required placeholder="Name">
+<input required placeholder="Course">
+<button>Submit</button>
+</form>
+<p id="output" class="output">
+</p>
+<script>form.onsubmit=e=>{e.preventDefault();output.textContent=form.checkValidity()?'Valid':'Required fields missing'}</script>
+</main>
+</body>
+</html>

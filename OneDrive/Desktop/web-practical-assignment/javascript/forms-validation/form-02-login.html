@@ -1,0 +1,21 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Forms 02 - Login</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<form id="form">
+<h1>Login</h1>
+<input id="username" required placeholder="Username">
+<input id="password" required type="password" minlength="8" placeholder="Password">
+<button>Login</button>
+</form>
+<p id="output" class="output">
+</p>
+<script>form.onsubmit=e=>{e.preventDefault();output.textContent=form.checkValidity()?'Login accepted.':'Username and password are required.'};</script>
+</main>
+</body>
+</html>

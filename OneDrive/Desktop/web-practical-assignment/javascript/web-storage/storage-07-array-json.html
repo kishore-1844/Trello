@@ -1,0 +1,15 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Storage 07 - Array JSON</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<button onclick="localStorage.setItem('colors',JSON.stringify(['blue','green','orange']));output.textContent=JSON.parse(localStorage.getItem('colors')).join(', ')">Store array</button>
+<p id="output">
+</p>
+</main>
+</body>
+</html>

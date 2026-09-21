@@ -1,0 +1,22 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 32 - To Do List</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>To-do list</h1>
+<input id="task" placeholder="New task">
+<button id="add">Add</button>
+<ul id="list">
+</ul>
+<script>add.addEventListener('click', () => { if (!task.value.trim()) return; const item = document.createElement('li'); item.textContent = task.value; item.className = 'item'; list.append(item); task.value = ''; });</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>

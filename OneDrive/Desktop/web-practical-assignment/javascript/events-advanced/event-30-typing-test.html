@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Event 30 - Typing Test</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<p>Type: JavaScript is fun</p>
+<input id="input">
+<p id="output" class="output">
+</p>
+<script>input.oninput=()=>output.textContent=input.value==='JavaScript is fun'?'Complete!':`${input.value.length} characters`;</script>
+</main>
+</body>
+</html>

@@ -1,0 +1,6 @@
+:root { --ink: #172033; --blue: #2563eb; --soft: #eff6ff; --line: #dbe3ee; --red: #dc2626; --green: #15803d; }
+* { box-sizing: border-box; } body { max-width: 900px; margin: 0 auto; padding: 2rem 1rem; color: var(--ink); background: #f8fafc; font: 1rem Arial, sans-serif; }
+main, .card { padding: 1.5rem; background: white; border: 1px solid var(--line); border-radius: 10px; } button { margin: .25rem; padding: .65rem 1rem; border: 0; border-radius: 5px; background: var(--blue); color: white; cursor: pointer; }
+input, select, textarea { width: 100%; padding: .65rem; border: 1px solid #94a3b8; border-radius: 5px; font: inherit; } form { display: grid; gap: .8rem; max-width: 600px; } label { display: grid; gap: .3rem; font-weight: bold; }
+.output { min-height: 2rem; margin: 1rem 0; padding: 1rem; background: var(--soft); white-space: pre-wrap; } .item { margin: .5rem 0; padding: 1rem; border: 1px solid var(--line); background: white; border-radius: 6px; } .error { color: var(--red); } .success { color: var(--green); }
+table { width: 100%; border-collapse: collapse; } th, td { padding: .7rem; border-bottom: 1px solid var(--line); text-align: left; } .box { width: 160px; height: 100px; padding: 1rem; background: #bfdbfe; }

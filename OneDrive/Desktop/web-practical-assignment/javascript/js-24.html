@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 24 - Click Event</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>Button click event</h1>
+<button id="button">Click me</button>
+<p class="output" id="output">Clicks: 0</p>
+<script>let clicks = 0; document.getElementById('button').addEventListener('click', () => { clicks += 1; document.getElementById('output').textContent = `Clicks: ${clicks}`; });</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>

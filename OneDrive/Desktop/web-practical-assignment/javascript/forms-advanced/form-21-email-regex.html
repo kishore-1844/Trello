@@ -1,0 +1,16 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form 21 - Email Regex</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<input id="email">
+<button onclick="output.textContent=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value)?'Valid':'Invalid'">Validate</button>
+<p id="output" class="output">
+</p>
+</main>
+</body>
+</html>

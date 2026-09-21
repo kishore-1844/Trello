@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 51 - Armstrong Number</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>Armstrong number</h1>
+<p class="output" id="output">
+</p>
+<script>const armstrong = 153; const digits = String(armstrong).split(''); const sum = digits.reduce((total, digit) => total + Number(digit) ** digits.length, 0); output.textContent = `${armstrong} is ${sum === armstrong ? '' : 'not '}an Armstrong number.`;</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>

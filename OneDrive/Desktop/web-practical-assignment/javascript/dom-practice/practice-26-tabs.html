@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM Practice 26 - Tabs</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<button onclick="show('one')">One</button>
+<button onclick="show('two')">Two</button>
+<p id="one">First tab content</p>
+<p id="two" hidden>Second tab content</p>
+<script>function show(id){one.hidden=id!=='one';two.hidden=id!=='two'}</script>
+</main>
+</body>
+</html>

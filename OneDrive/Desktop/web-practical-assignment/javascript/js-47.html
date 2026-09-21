@@ -1,0 +1,24 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 47 - Interactive Webpage</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>Interactive project board</h1>
+<button id="add">Add card</button>
+<div class="grid" id="cards">
+</div>
+<script>let cardNumber = 0; add.onclick = () => { cardNumber += 1; cards.insertAdjacentHTML('beforeend', `<article class="item">
+<strong>Card ${cardNumber}</strong>
+<p>Created interactively.</p>
+</article>`); };</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>

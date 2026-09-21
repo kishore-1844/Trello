@@ -1,0 +1,16 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form 25 - Field Events</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<input id="field">
+<p id="output" class="output">
+</p>
+<script>field.onfocus=()=>output.textContent='Focus';field.oninput=()=>output.textContent='Input';field.onchange=()=>output.textContent='Change';field.onblur=()=>output.textContent='Blur';</script>
+</main>
+</body>
+</html>

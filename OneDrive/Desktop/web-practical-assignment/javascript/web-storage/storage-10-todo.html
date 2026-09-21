@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Storage 10 - Todo</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<input id="task">
+<button onclick="save()">Add</button>
+<ul id="list">
+</ul>
+<script>let tasks=JSON.parse(localStorage.getItem('tasks')||'[]');function render(){list.innerHTML=tasks.map(task=>`<li>${task}</li>`).join('')}function save(){tasks.push(task.value);localStorage.setItem('tasks',JSON.stringify(tasks));render()}render();</script>
+</main>
+</body>
+</html>

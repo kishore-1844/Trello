@@ -1,0 +1,21 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form 32 - Contact</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<form onsubmit="event.preventDefault();output.textContent='Message sent'">
+<input required placeholder="Name">
+<input required type="email" placeholder="Email">
+<textarea required placeholder="Message">
+</textarea>
+<button>Send</button>
+</form>
+<p id="output" class="output">
+</p>
+</main>
+</body>
+</html>

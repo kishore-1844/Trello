@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form 39 - Dynamic Fields</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<select onchange="extra.hidden=this.value!=='student'">
+<option value="guest">Guest</option>
+<option value="student">Student</option>
+</select>
+<input id="extra" hidden placeholder="Student ID">
+</main>
+</body>
+</html>

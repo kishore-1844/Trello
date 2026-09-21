@@ -1,0 +1,37 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSS 13 - Display</title>
+<style>
+	body { font: 1rem Arial; padding: 2rem; }
+	.block { display: block; background: #bfdbfe; padding: 0.5rem; }
+	.inline { display: inline; background: #fde68a; padding: 0.5rem; }
+	.inline-block { display: inline-block; background: #bbf7d0; padding: 1rem; margin: 0.5rem; }
+	.flex { display: flex; gap: 1rem; background: #e0e7ff; padding: 1rem; }
+	.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; background: #fce7f3; padding: 1rem; }
+	.none { display: none; }
+</style>
+</head>
+<body>
+<h1>Display Properties</h1>
+<span class="block">Block</span>
+<span class="inline">Inline</span>
+<span class="inline-block">Inline-block</span>
+<div class="flex">
+<b>Flex A</b>
+<b>Flex B</b>
+</div>
+<div class="grid">
+<b>Grid 1</b>
+<b>Grid 2</b>
+<b>Grid 3</b>
+</div>
+<p class="none">Hidden with display none</p>
+<p>
+<a href="index.html">Back to CSS exercises</a>
+</p>
+</body>
+</html>
+

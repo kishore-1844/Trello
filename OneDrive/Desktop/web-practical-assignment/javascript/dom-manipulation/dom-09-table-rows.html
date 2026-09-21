@@ -1,0 +1,26 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM 09 - Table Rows</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<h1>Add and delete rows</h1>
+<button onclick="addRow()">Add row</button>
+<table id="table">
+<tr>
+<th>Task</th>
+<th>Action</th>
+</tr>
+</table>
+<script>function addRow(){table.insertAdjacentHTML('beforeend','<tr>
+<td>New task</td>
+<td>
+<button onclick="this.closest(\'tr\').remove()">Delete</button>
+</td>
+</tr>')}</script>
+</main>
+</body>
+</html>

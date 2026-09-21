@@ -1,0 +1,16 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Project 02 - Clock</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<h1>Digital clock</h1>
+<p id="clock" class="metric">
+</p>
+<script>setInterval(()=>clock.textContent=new Date().toLocaleTimeString(),1000);</script>
+</main>
+</body>
+</html>

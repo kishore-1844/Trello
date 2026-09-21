@@ -1,0 +1,28 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM 10 - Filter Table</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<h1>Search table records</h1>
+<input id="search" placeholder="Search names">
+<table>
+<tbody id="rows">
+<tr>
+<td>Asha</td>
+</tr>
+<tr>
+<td>Maya</td>
+</tr>
+<tr>
+<td>Lee</td>
+</tr>
+</tbody>
+</table>
+<script>search.oninput = () => rows.querySelectorAll('tr').forEach(row => row.hidden = !row.textContent.toLowerCase().includes(search.value.toLowerCase()));</script>
+</main>
+</body>
+</html>

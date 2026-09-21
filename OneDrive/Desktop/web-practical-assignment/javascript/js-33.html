@@ -1,0 +1,22 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 33 - Quiz</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>Quiz application</h1>
+<p>Which keyword declares a constant?</p>
+<button data-answer="false">let</button> <button data-answer="true">const</button>
+<p class="output" id="output">
+</p>
+<script>document.querySelectorAll('button').forEach(button => button.addEventListener('click', () => { output.textContent = button.dataset.answer === 'true' ? 'Correct!' : 'Try again.'; }));</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>

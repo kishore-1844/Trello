@@ -1,0 +1,19 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Forms 07 - Dynamic Errors</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<form id="form">
+<input id="email" type="email" placeholder="Email">
+<span id="error" class="error">
+</span>
+<button>Continue</button>
+</form>
+<script>form.onsubmit=e=>{e.preventDefault();error.textContent=email.validity.valid?'':'Enter a valid email without reloading.'};</script>
+</main>
+</body>
+</html>

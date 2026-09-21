@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>HTML 15 - Personal Portfolio</title>
+	<style>
+		:root { --ink: #172033; --accent: #c2410c; --paper: #fffaf3; }
+		* { box-sizing: border-box; }
+		body { margin: 0; background: var(--paper); color: var(--ink); font-family: Georgia, serif; line-height: 1.6; }
+		header, main, footer { max-width: 900px; margin: auto; padding: 2rem 1.25rem; }
+		header { padding-top: 5rem; border-bottom: 3px solid var(--accent); }
+		h1 { margin: 0; font-size: clamp(2.5rem, 8vw, 5rem); line-height: 1; }
+		.role { color: var(--accent); font-size: 1.3rem; }
+		.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+		.project { padding: 1.25rem; border: 1px solid #d6c4ae; background: white; }
+		.project h3 { margin-top: 0; }
+		a { color: var(--accent); }
+		@media (max-width: 650px) { header { padding-top: 3rem; } .projects { grid-template-columns: 1fr; } }
+	</style>
+</head>
+<body>
+	<header><p class="role">Web Developer</p><h1>Alex Morgan</h1><p>I create clear, accessible websites that help people find and use information.</p></header>
+	<main>
+		<section><h2>Selected Work</h2><div class="projects"><article class="project"><h3>Study Planner</h3><p>A responsive planner for organizing courses and deadlines.</p></article><article class="project"><h3>Local Guide</h3><p>An accessible guide to independent places in my city.</p></article><article class="project"><h3>Recipe Archive</h3><p>A searchable collection of simple family recipes.</p></article></div></section>
+		<section><h2>Contact</h2><p>Let us work together: <a href="mailto:alex@example.com">alex@example.com</a></p></section>
+		<p><a href="index.html">Back to HTML exercises</a></p>
+	</main>
+	<footer><small>&copy; 2026 Alex Morgan</small></footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 28 - Calculator</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>Simple calculator</h1>
+<div class="grid">
+<input id="first" type="number" value="8">
+<select id="operator">
+<option>+</option>
+<option>-</option>
+<option>*</option>
+<option>/</option>
+</select>
+<input id="second" type="number" value="4">
+</div>
+<button id="calculate">Calculate</button>
+<p class="output" id="output">
+</p>
+<script>document.getElementById('calculate').addEventListener('click', () => { const a = Number(first.value); const b = Number(second.value); const operation = operator.value; document.getElementById('output').textContent = operation === '+' ? a + b : operation === '-' ? a - b : operation === '*' ? a * b : a / b; });</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>

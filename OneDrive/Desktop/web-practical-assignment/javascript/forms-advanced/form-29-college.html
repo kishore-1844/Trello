@@ -1,0 +1,25 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form 29 - College Admission</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<form id="form">
+<h1>College admission</h1>
+<input required placeholder="Name">
+<input required type="email" placeholder="Email">
+<select required>
+<option value="">Course</option>
+<option>BCA</option>
+</select>
+<button>Apply</button>
+</form>
+<p id="output" class="output">
+</p>
+<script>form.onsubmit=e=>{e.preventDefault();output.textContent=form.checkValidity()?'Application valid':'Complete fields'}</script>
+</main>
+</body>
+</html>

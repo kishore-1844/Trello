@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Project 03 - Stopwatch</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<h1>Stopwatch</h1>
+<p id="display" class="metric">0</p>
+<button onclick="start()">Start</button>
+<button onclick="clearInterval(timer)">Stop</button>
+<script>let seconds=0;let timer;function start(){clearInterval(timer);timer=setInterval(()=>display.textContent=++seconds+'s',1000)}</script>
+</main>
+</body>
+</html>

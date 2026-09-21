@@ -1,0 +1,14 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Storage 15 - Font Size</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body id="page">
+<main>
+<button onclick="page.style.fontSize='1.3rem';localStorage.setItem('fontSize','1.3rem')">Use large text</button>
+<script>page.style.fontSize=localStorage.getItem('fontSize')||'1rem'</script>
+</main>
+</body>
+</html>

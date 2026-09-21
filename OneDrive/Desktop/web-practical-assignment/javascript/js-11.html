@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 11 - Digit Sum</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>Sum of digits</h1>
+<p class="output" id="output">
+</p>
+<script>const digits = String(5832).split('').map(Number); document.getElementById('output').textContent = digits.reduce((sum, digit) => sum + digit, 0);</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>

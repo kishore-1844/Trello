@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM Practice 34 - Edit Todo</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<input id="task">
+<button onclick="add()">Add</button>
+<ul id="list">
+</ul>
+<script>function add(){list.insertAdjacentHTML('beforeend',`<li class="item" ondblclick="this.contentEditable=true">${task.value}</li>`);task.value=''}</script>
+</main>
+</body>
+</html>

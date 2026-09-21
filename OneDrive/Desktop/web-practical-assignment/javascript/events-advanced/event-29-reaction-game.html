@@ -1,0 +1,16 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Event 29 - Reaction Game</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<button id="button">Wait...</button>
+<p id="output" class="output">
+</p>
+<script>const start=Date.now();setTimeout(()=>{button.textContent='Click now';button.onclick=()=>output.textContent=`Reaction: ${Date.now()-start} ms`},1500);</script>
+</main>
+</body>
+</html>

@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 18 - Arrays</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>Arrays and array methods</h1>
+<p class="output" id="output">
+</p>
+<script>const fruits = ['Apple', 'Banana', 'Mango']; fruits.push('Orange'); document.getElementById('output').textContent = `Map: ${fruits.map(fruit => fruit.toUpperCase()).join(', ')}\nFilter: ${fruits.filter(fruit => fruit.length > 5).join(', ')}`;</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>

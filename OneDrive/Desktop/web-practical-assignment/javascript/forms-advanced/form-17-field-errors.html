@@ -1,0 +1,16 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form 17 - Field Errors</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<input id="email" type="email" placeholder="Email">
+<span id="error" class="error">
+</span>
+<button onclick="error.textContent=email.validity.valid?'':'Invalid email'">Check</button>
+</main>
+</body>
+</html>

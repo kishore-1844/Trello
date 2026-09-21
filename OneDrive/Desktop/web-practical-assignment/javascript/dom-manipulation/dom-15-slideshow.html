@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM 15 - Slideshow</title>
+<link rel="stylesheet" href="../shared.css">
+<style>#slide{height:160px;display:grid;place-items:center;color:white;font-size:2rem}</style>
+</head>
+<body>
+<main>
+<h1>Image slideshow</h1>
+<div id="slide" style="background:#2563eb">Slide 1</div>
+<button id="next">Next</button>
+<script>const slides=[['Slide 1','#2563eb'],['Slide 2','#0891b2'],['Slide 3','#f97316']]; let index=0; next.onclick=()=>{index=(index+1)%slides.length; slide.textContent=slides[index][0]; slide.style.background=slides[index][1];};</script>
+</main>
+</body>
+</html>

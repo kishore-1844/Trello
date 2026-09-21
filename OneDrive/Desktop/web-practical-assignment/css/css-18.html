@@ -1,0 +1,24 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS 18 - Variables</title>
+  <style>
+    :root { --ink: #172033; --brand: #0f766e; --accent: #f97316; --space: 1rem; }
+    body { font: 1rem Arial; color: var(--ink); padding: 2rem; }
+    .panel { padding: calc(var(--space) * 2); border: 3px solid var(--brand); }
+    button { padding: var(--space); background: var(--accent); color: white; border: 0; }
+  </style>
+</head>
+<body>
+<div class="panel">
+<h1>Custom Properties</h1>
+<p>Colors and spacing come from variables declared on :root.</p>
+<button>Variable-powered button</button>
+</div>
+<p>
+<a href="index.html">Back to CSS exercises</a>
+</p>
+</body>
+</html>

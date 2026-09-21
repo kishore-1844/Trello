@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>HTML 09 - Input Types</title>
+	<style>
+		body { font-family: Arial, sans-serif; max-width: 650px; margin: 2rem auto; padding: 0 1rem; }
+		form { display: grid; gap: 1rem; padding: 1.5rem; border: 1px solid #cbd5e1; border-radius: 8px; }
+		label { display: grid; gap: 0.35rem; font-weight: 600; }
+		input, button { padding: 0.65rem; font: inherit; }
+		button { cursor: pointer; background: #1d4ed8; color: white; border: 0; border-radius: 4px; }
+	</style>
+</head>
+<body>
+	<h1>Student Registration Form</h1>
+	<p>This form demonstrates common HTML5 input types.</p>
+	<form action="#" method="post">
+		<label for="student-name">Full name
+			<input id="student-name" name="student-name" type="text" required>
+		</label>
+		<label for="email">Email address
+			<input id="email" name="email" type="email" placeholder="student@example.com" required>
+		</label>
+		<label for="birth-date">Date of birth
+			<input id="birth-date" name="birth-date" type="date" required>
+		</label>
+		<label for="age">Age
+			<input id="age" name="age" type="number" min="16" max="100" required>
+		</label>
+		<label for="password">Create password
+			<input id="password" name="password" type="password" minlength="8" required>
+		</label>
+		<button type="submit">Register</button>
+	</form>
+	<p><a href="index.html">Back to HTML exercises</a></p>
+</body>
+</html>

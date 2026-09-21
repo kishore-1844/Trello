@@ -1,0 +1,18 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Project 12 - Shopping Cart</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<h1>Shopping cart</h1>
+<button onclick="add('Book',12)">Add book $12</button>
+<button onclick="add('Pen',3)">Add pen $3</button>
+<p id="output" class="output">
+</p>
+<script>let total=0;function add(name,price){total+=price;output.textContent=`${name} added. Total: $${total}`}</script>
+</main>
+</body>
+</html>

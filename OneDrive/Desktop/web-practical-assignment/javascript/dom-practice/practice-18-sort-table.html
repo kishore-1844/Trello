@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM Practice 18 - Sort Table</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<button onclick="sortRows()">Sort records</button>
+<table>
+<tbody id="rows">
+<tr>
+<td>Maya</td>
+</tr>
+<tr>
+<td>Asha</td>
+</tr>
+<tr>
+<td>Lee</td>
+</tr>
+</tbody>
+</table>
+<script>function sortRows(){[...rows.children].sort((a,b)=>a.textContent.localeCompare(b.textContent)).forEach(row=>rows.append(row))}</script>
+</main>
+</body>
+</html>

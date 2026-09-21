@@ -1,0 +1,16 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Project 04 - Countdown</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<h1>Countdown</h1>
+<p id="display" class="metric">10</p>
+<button onclick="start()">Start</button>
+<script>function start(){let n=10;const timer=setInterval(()=>{display.textContent=--n;if(n<=0)clearInterval(timer)},1000)}</script>
+</main>
+</body>
+</html>

@@ -1,0 +1,19 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form 40 - No Reload</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<form onsubmit="event.preventDefault();output.textContent=this.checkValidity()?'Saved without reload':'Fix errors'">
+<input required placeholder="Name">
+<input required type="email" placeholder="Email">
+<button>Save</button>
+</form>
+<p id="output" class="output">
+</p>
+</main>
+</body>
+</html>

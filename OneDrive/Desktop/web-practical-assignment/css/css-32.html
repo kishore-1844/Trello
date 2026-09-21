@@ -1,0 +1,26 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS 32 - 2D Transforms</title>
+<style>
+  body { font: 1rem Arial; padding: 2rem; } .row { display: flex; gap: 2rem; flex-wrap: wrap; }
+  .shape { width: 130px; height: 100px; display: grid; place-items: center; background: #bfdbfe; transition: transform 0.4s; }
+  .rotate:hover { transform: rotate(10deg); } .scale:hover { transform: scale(1.2); }
+  .translate:hover { transform: translate(15px, -10px); } .skew:hover { transform: skew(-12deg); }
+</style>
+</head>
+<body>
+<h1>2D Transformations</h1>
+<div class="row">
+<div class="shape rotate">rotate</div>
+<div class="shape scale">scale</div>
+<div class="shape translate">translate</div>
+<div class="shape skew">skew</div>
+</div>
+<p>
+<a href="index.html">Back to CSS exercises</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 59 - Array Frequency</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>Frequency of array elements</h1>
+<p class="output" id="output">
+</p>
+<script>const items = ['a', 'b', 'a', 'c', 'b', 'a']; const frequency = items.reduce((counts, item) => ({...counts, [item]: (counts[item] || 0) + 1}), {}); output.textContent = JSON.stringify(frequency, null, 2);</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>

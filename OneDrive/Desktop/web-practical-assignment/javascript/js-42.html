@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 42 - Async Patterns</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>Callbacks, promises, and async/await</h1>
+<p class="output" id="output">
+</p>
+<script>function delayedMessage() { return new Promise(resolve => setTimeout(() => resolve('Async result received.'), 300)); } async function run() { output.textContent = await delayedMessage(); } run();</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>

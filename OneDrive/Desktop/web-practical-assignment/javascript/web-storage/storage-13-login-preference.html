@@ -1,0 +1,18 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Storage 13 - Login Preference</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<label>
+<input id="remember" type="checkbox"> Remember me</label>
+<button onclick="localStorage.setItem('remember',remember.checked)">Save preference</button>
+<p id="output">
+</p>
+<script>remember.checked=localStorage.getItem('remember')==='true';</script>
+</main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Storage 22 - Restore Form</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<input id="name" placeholder="Name">
+<button onclick="localStorage.setItem('savedName',name.value)">Save</button>
+<button onclick="name.value=localStorage.getItem('savedName')||''">Restore</button>
+</main>
+</body>
+</html>

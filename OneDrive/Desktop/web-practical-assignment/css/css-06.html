@@ -1,0 +1,32 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSS 06 - Borders</title>
+<style>
+	body { font-family: Arial; padding: 2rem; }
+	.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
+	.box { padding: 1.5rem; text-align: center; }
+	.solid { border: 3px solid #2563eb; }
+	.dashed { border: 4px dashed #f97316; }
+	.dotted { border: 5px dotted #16a34a; }
+	.double { border: 6px double #7c3aed; border-radius: 20px; }
+	.pill { border: 2px solid #0f766e; border-radius: 999px; }
+</style>
+</head>
+<body>
+<h1>Border Styles and Radius</h1>
+<div class="grid">
+<div class="box solid">Solid</div>
+<div class="box dashed">Dashed</div>
+<div class="box dotted">Dotted</div>
+<div class="box double">Double + radius</div>
+<div class="box pill">Pill</div>
+</div>
+<p>
+<a href="index.html">Back to CSS exercises</a>
+</p>
+</body>
+</html>
+

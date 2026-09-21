@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Events 02 - Keyboard Events</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<h1>Keyboard events</h1>
+<input id="input" placeholder="Type here">
+<p class="output" id="output">
+</p>
+<script>input.onkeydown=event=>output.textContent=`Key down: ${event.key}`; input.onkeyup=event=>output.textContent=`Key up: ${event.key}`;</script>
+</main>
+</body>
+</html>

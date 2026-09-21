@@ -1,0 +1,15 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Storage 17 - Visitor Counter</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<p id="output" class="metric">
+</p>
+<script>const visits=Number(localStorage.getItem('visits')||0)+1;localStorage.setItem('visits',visits);output.textContent=`Visit ${visits}`;</script>
+</main>
+</body>
+</html>

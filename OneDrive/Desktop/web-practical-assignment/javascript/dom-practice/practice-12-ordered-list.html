@@ -1,0 +1,16 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM Practice 12 - Ordered List</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<input id="value" placeholder="List item">
+<button onclick="list.insertAdjacentHTML('beforeend',`<li>${value.value}</li>`)">Add</button>
+<ol id="list">
+</ol>
+</main>
+</body>
+</html>

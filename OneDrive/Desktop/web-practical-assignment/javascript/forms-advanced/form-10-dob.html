@@ -1,0 +1,16 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form 10 - Date of Birth</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<input id="dob" type="date">
+<button onclick="output.textContent=dob.value&&new Date(dob.value)<new Date()?'Valid date':'Choose a past date'">Validate DOB</button>
+<p id="output" class="output">
+</p>
+</main>
+</body>
+</html>

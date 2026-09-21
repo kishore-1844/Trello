@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Storage 21 - Auto Save</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<textarea id="text" placeholder="Autosaved text">
+</textarea>
+<p id="output">
+</p>
+<script>text.value=localStorage.getItem('draft')||'';text.oninput=()=>{localStorage.setItem('draft',text.value);output.textContent='Draft saved'}</script>
+</main>
+</body>
+</html>

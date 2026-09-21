@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>HTML 12 - CSS Selectors</title>
+	<style>
+		* { box-sizing: border-box; }
+		body { margin: 2rem; background: #f1f5f9; color: #1e293b; font-family: Verdana, sans-serif; }
+		h1 { color: #0f766e; font-size: 2rem; }
+		.intro { font-size: 1.1rem; }
+		#selector-demo { max-width: 700px; margin: 2rem auto; padding: 1.5rem; border: 2px solid #0f766e; background: white; }
+		#selector-demo p { line-height: 1.6; }
+		ul li { margin: 0.5rem; padding: 0.4rem; border-bottom: 1px solid #cbd5e1; }
+		ul li:first-child { color: #be123c; font-weight: bold; }
+		a[href] { text-decoration: underline; }
+		a:hover { color: #be123c; }
+	</style>
+</head>
+<body>
+	<section id="selector-demo">
+		<h1>CSS Selector Demonstration</h1>
+		<p class="intro">This page demonstrates universal, element, class, ID, descendant, pseudo-class, and attribute selectors.</p>
+		<ul>
+			<li>Element selector: all list items have spacing and borders.</li>
+			<li>Class selector: this paragraph uses the <code>.intro</code> class.</li>
+			<li>First-child selector: this item has a special color.</li>
+		</ul>
+		<a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors">Learn about CSS selectors</a>
+	</section>
+	<p><a href="index.html">Back to HTML exercises</a></p>
+</body>
+</html>

@@ -1,0 +1,23 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM 08 - Dynamic Table</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<main>
+<h1>Dynamic table</h1>
+<table id="table">
+<tr>
+<th>Name</th>
+<th>Score</th>
+</tr>
+</table>
+<script>[['Asha',92],['Maya',87],['Lee',95]].forEach(row => table.insertAdjacentHTML('beforeend', `<tr>
+<td>${row[0]}</td>
+<td>${row[1]}</td>
+</tr>`));</script>
+</main>
+</body>
+</html>

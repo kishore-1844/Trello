@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Storage 09 - Student Records</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<input id="name" placeholder="Student">
+<button onclick="save()">Save record</button>
+<ul id="list">
+</ul>
+<script>function save(){const records=JSON.parse(localStorage.getItem('students')||'[]');records.push(name.value);localStorage.setItem('students',JSON.stringify(records));list.innerHTML=records.map(item=>`<li>${item}</li>`).join('')}</script>
+</main>
+</body>
+</html>

@@ -1,0 +1,19 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Storage 25 - CRUD</title>
+<link rel="stylesheet" href="../advanced-shared.css">
+</head>
+<body>
+<main>
+<input id="value" placeholder="Record">
+<button onclick="createRecord()">Create</button>
+<button onclick="readRecords()">Read</button>
+<button onclick="localStorage.removeItem('records');readRecords()">Delete all</button>
+<p id="output" class="output">
+</p>
+<script>function createRecord(){const records=JSON.parse(localStorage.getItem('records')||'[]');records.push(value.value);localStorage.setItem('records',JSON.stringify(records));readRecords()}function readRecords(){output.textContent=JSON.parse(localStorage.getItem('records')||'[]').join(', ')}</script>
+</main>
+</body>
+</html>

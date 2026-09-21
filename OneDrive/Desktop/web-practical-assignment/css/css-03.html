@@ -1,0 +1,32 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS 03 - Combinators</title>
+<style>
+	body { font: 1rem Arial; margin: 2rem; }
+	.box { padding: 1rem; border: 1px solid #94a3b8; }
+	.box p { color: #0369a1; }
+	.box > p { font-weight: bold; }
+	.box h2 + p { border-top: 2px solid #f97316; padding-top: 0.5rem; }
+	.box h2 ~ p { background: #fef3c7; margin: 0.5rem 0; }
+</style>
+</head>
+<body>
+<div class="box">
+<h2>Combinator selectors</h2>
+<p>Child selector: direct paragraph.</p>
+<div>
+<p>Descendant selector: nested paragraph.</p>
+</div>
+<p>Adjacent and general sibling example.</p>
+<p>Another general sibling.</p>
+</div>
+<p>
+<a href="index.html">Back to CSS exercises</a>
+</p>
+</body>
+</html>
+
+

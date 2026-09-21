@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JS 30 - Form Validation</title>
+<link rel="stylesheet" href="js-styles.css">
+</head>
+<body>
+<main>
+<h1>Form validation</h1>
+<form id="form">
+<label>Name<input id="name" required>
+</label>
+<label>Email<input id="email" type="email" required>
+</label>
+<button>Submit</button>
+</form>
+<p class="output" id="output">
+</p>
+<script>form.addEventListener('submit', event => { event.preventDefault(); output.textContent = form.checkValidity() ? 'Form is valid.' : 'Please complete all fields.'; });</script>
+<p>
+<a href="index.html">Back to JavaScript exercises</a>
+</p>
+</main>
+</body>
+</html>
